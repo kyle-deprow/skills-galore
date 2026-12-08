@@ -1,0 +1,4 @@
+interface:
+  display_name: "Luna/Opus Implementation Loop"
+  short_description: "Implement with Luna, review with Opus"
+  default_prompt: "Use $luna-opus-implementation for a bounded implement-review-fix coding loop."

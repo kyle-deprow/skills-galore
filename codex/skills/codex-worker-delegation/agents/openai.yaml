@@ -1,0 +1,6 @@
+interface:
+  display_name: "Codex Worker Delegation"
+  short_description: "Delegate precise coding tasks to Luna workers"
+  default_prompt: "Use $codex-worker-delegation to plan and delegate this coding task to a tightly scoped Luna worker."
+policy:
+  allow_implicit_invocation: true

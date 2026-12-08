@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fable Plan Handoff"
+  short_description: "Delegate requirements, specs, and plans to Fable"
+  default_prompt: "Use $claude-fable-cli to hand these requirements, specs, and plan to Fable for execution, with occasional high-level Codex oversight."
